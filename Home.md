@@ -102,7 +102,7 @@ PointsAPI.removePoints(player, amount);
 PointsAPI.reset(player);
 
 ```
-### Asynchronous Processing
+## Asynchronous Processing
 To process tasks asynchronously, use the following method provided by the Bukkit library.
 
 ```java
